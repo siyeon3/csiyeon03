@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/kimsiyeon/Csiyeon/data_structures_docker/siyeon'
+relocations:     []
+...
